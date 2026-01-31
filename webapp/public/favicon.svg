@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="32" height="32" rx="8" fill="#0f172a"/>
+  <!-- Chain links / Layers icon -->
+  <g fill="url(#grad1)">
+    <!-- Top layer -->
+    <path d="M16 6L26 11V13L16 18L6 13V11L16 6Z" opacity="0.9"/>
+    <!-- Middle layer -->
+    <path d="M6 15L16 20L26 15V17L16 22L6 17V15Z" opacity="0.7"/>
+    <!-- Bottom layer -->
+    <path d="M6 19L16 24L26 19V21L16 26L6 21V19Z" opacity="0.5"/>
+  </g>
+</svg>

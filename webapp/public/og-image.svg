@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="20" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Grid pattern -->
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="630"/>
+    <line x1="100" y1="0" x2="100" y2="630"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="500" y1="0" x2="500" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="700" y1="0" x2="700" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+    <line x1="1100" y1="0" x2="1100" y2="630"/>
+    <line x1="1200" y1="0" x2="1200" y2="630"/>
+    <line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="500" x2="1200" y2="500"/>
+  </g>
+
+  <!-- Glow effects -->
+  <ellipse cx="200" cy="150" rx="300" ry="200" fill="#14b8a6" fill-opacity="0.15" filter="url(#glow)"/>
+  <ellipse cx="1000" cy="480" rx="250" ry="180" fill="#8b5cf6" fill-opacity="0.1" filter="url(#glow)"/>
+
+  <!-- Logo icon -->
+  <g transform="translate(100, 240)">
+    <rect width="80" height="80" rx="16" fill="url(#accentGrad)"/>
+    <g fill="#ffffff">
+      <path d="M40 20L65 32V36L40 48L15 36V32L40 20Z" opacity="0.95"/>
+      <path d="M15 42L40 54L65 42V46L40 58L15 46V42Z" opacity="0.75"/>
+      <path d="M15 52L40 64L65 52V56L40 68L15 56V52Z" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- Title -->
+  <text x="200" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" fill="#ffffff">ChainLens</text>
+
+  <!-- Subtitle -->
+  <text x="200" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="32" fill="#94a3b8">Multi-Chain Transaction Explorer</text>
+
+  <!-- Feature badges -->
+  <g transform="translate(200, 380)">
+    <rect width="140" height="40" rx="8" fill="#14b8a6" fill-opacity="0.2" stroke="#14b8a6" stroke-opacity="0.4"/>
+    <text x="70" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#14b8a6" text-anchor="middle">25+ Chains</text>
+  </g>
+  <g transform="translate(360, 380)">
+    <rect width="160" height="40" rx="8" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <text x="80" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#8b5cf6" text-anchor="middle">CSV Export</text>
+  </g>
+  <g transform="translate(540, 380)">
+    <rect width="160" height="40" rx="8" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-opacity="0.4"/>
+    <text x="80" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#06b6d4" text-anchor="middle">Privacy First</text>
+  </g>
+
+  <!-- Blockchain icons decoration -->
+  <g fill="#ffffff" fill-opacity="0.1">
+    <circle cx="900" cy="200" r="30"/>
+    <circle cx="980" cy="160" r="20"/>
+    <circle cx="1040" cy="220" r="25"/>
+    <circle cx="920" cy="280" r="18"/>
+    <circle cx="1000" cy="300" r="22"/>
+    <circle cx="1080" cy="260" r="15"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="580" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#64748b" text-anchor="middle">Explore blockchain transactions across 25+ networks</text>
+</svg>
